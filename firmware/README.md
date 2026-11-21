@@ -4,6 +4,12 @@ Arduino firmware for the ESP32-S3-N16R8: 16 MB flash and 8 MB octal PSRAM. It mo
 
 ## Setup and configuration
 
+### Sensor testing
+
+Standalone sensor tests live in [src/sensor-tests/](src/sensor-tests/README.md).
+See that guide for load cell wiring, calibration, build/upload commands, and
+instructions for adding and documenting new sensor tests.
+
 Install VS Code and the PlatformIO IDE extension. Open this `firmware/` directory as the PlatformIO project and let PlatformIO install the platform and Arduino toolchain. Connect the board with a USB data cable.
 
 [platformio.ini](platformio.ini) defines environment `esp32-s3`:
